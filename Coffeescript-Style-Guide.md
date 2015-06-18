@@ -38,38 +38,6 @@ bar:
   value: 87
 ```
 
-## Module Imports
-
-If using a module system (CommonJS Modules, AMD, etc.), `require` statements should be placed on separate lines.
-
-```coffeescript
-require 'lib/setup'
-Backbone = require 'backbone'
-```
-These statements should be grouped in the following order:
-
-1. Standard library imports _(if a standard library exists)_
-2. Third party library imports
-3. Local imports _(imports specific to this application or library)_
-
-## Whitespace in Expressions and Statements
-
-Avoid extraneous whitespace in the following situations:
-
-- Immediately inside parentheses, brackets or braces
-
-    ```coffeescript
-       ($ 'body') # Yes
-       ( $ 'body' ) # No
-    ```
-
-- Immediately before a comma
-
-    ```coffeescript
-       console.log x, y # Yes
-       console.log x , y # No
-    ```
-
 ## Comments
 
 If modifying code that is described by an existing comment, update the comment such that it accurately reflects the new code. (Ideally, improve the code to obviate the need for the comment, and delete the comment entirely.)
