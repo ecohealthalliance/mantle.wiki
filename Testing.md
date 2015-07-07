@@ -6,9 +6,11 @@ You can run unit tests for a package and display the results in the browser usin
 
 `    meteor test-packages packages/NAME_OF_PACKAGE`
 
+
 Alternatively, you can use [spacejam](http://practicalmeteor.com/testing-meteor-packages-command-line-travis-ci/) to run the unit tests in the console using the command
 
 `    spacejam test-packages packages/NAME_OF_PACKAGE`
+
 
 # End-to-end tests
 Our unit tests are app-level and are written with [Cucumber](https://github.com/xolvio/meteor-cucumber). You can run a single spec by putting the tag "@dev" just above the spec's scenario definition, then starting your meteor server.  The result of the spec will show up in the Velocity window.
