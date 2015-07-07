@@ -23,6 +23,7 @@ foo bar
 ```
 
 If a method call is spread out over multiple lines (e.g., if one of its arguments is an anonymous function), leave off the parentheses.
+```
 # No
 foo(bar, (arg) ->
     value
