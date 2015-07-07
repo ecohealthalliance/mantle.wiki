@@ -9,7 +9,7 @@ You can run unit tests for a package and display the results in the browser usin
 
 Alternatively, you can use [spacejam](http://practicalmeteor.com/testing-meteor-packages-command-line-travis-ci/) to run the unit tests in the console using the command
 
-`    spacejam test-packages packages/NAME_OF_PACKAGE`
+`spacejam test-packages packages/NAME_OF_PACKAGE`
 
 
 # End-to-end tests
@@ -17,7 +17,7 @@ Our end-to-end tests are app-level and are written with [Cucumber](https://githu
 
 Add the following line to your environment (e.g., add it to ~/.bash_profile) to prevent Velocity from saving a screenshot every time a test fails:
 
-`    export CHIMP_OPTIONS="--tags=@dev --browser=chrome --no-screenshotsOnError"`
+`export CHIMP_OPTIONS="--tags=@dev --browser=chrome --no-screenshotsOnError"`
 
 You can run all tests by running
 
