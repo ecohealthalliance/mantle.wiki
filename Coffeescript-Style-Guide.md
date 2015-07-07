@@ -13,13 +13,24 @@ Use a single blank line within the bodies of methods or functions in cases where
 Do not include trailing whitespace on any lines.
 
 ### Parentheses in Method Calls
-Generally use parentheses in method calls. 
+Generally use parentheses in method calls that are contained on one line.
 ```coffeescript
 # Yes
 foo(bar)
 
 # No
 foo bar
+```
+
+If a method call is spread out over multiple lines (e.g., if one of its arguments is an anonymous function), leave off the parentheses.
+# No
+foo(bar, (arg) ->
+    value
+)
+
+# Yes
+foo bar, (arg) ->
+    value
 ```
 
 ### Optional Commas
@@ -83,13 +94,6 @@ When declaring a function that takes arguments, always use a single space after 
 ```coffeescript
 foo = (arg1, arg2) -> # Yes
 foo = (arg1, arg2)-> # No
-```
-
-Use parentheses when declaring functions that take no arguments:
-
-```coffeescript
-bar = () -> # Yes
-bar = -> # No
 ```
 
 In cases where method calls are being chained and the code does not fit on a single line, each call should be placed on a separate line and indented by one level (i.e., two spaces), with a leading `.`.
