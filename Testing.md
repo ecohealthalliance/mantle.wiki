@@ -17,7 +17,7 @@ Our end-to-end tests are app-level and are written with [Cucumber](https://githu
 
 Add the following line to your environment (e.g., add it to ~/.bash_profile) to prevent Velocity from saving a screenshot every time a test fails:
 
-`export CHIMP_OPTIONS="--tags=@dev --browser=chrome --no-screenshotsOnError"`
+`export CHIMP_OPTIONS="--tags=@dev --no-screenshotsOnError"`
 
 You can run all tests by running
 
